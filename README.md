@@ -4,9 +4,11 @@ EWOSTA is a browser-based demo for coordinating e-waste drop-offs at EV charging
 
 ## Demo
 
-The app is published with GitHub Pages:
+This fork's GitHub Pages deployment URL:
 
-**https://hrakashchauhan.github.io/Ewosta/**
+**https://noelalexiouse.github.io/Ewosta/**
+
+Original project and demo: [hrakashchauhan/Ewosta](https://github.com/hrakashchauhan/Ewosta).
 
 The demo starts in the partner portal. Use the navigation to switch between the partner portal, EV hub map, drop-off flow, and impact/rewards store. The reset button in the header restores the sample data.
 
@@ -15,7 +17,7 @@ The demo starts in the partner portal. Use the navigation to switch between the 
 Requirements: Node.js 20.19+ or 22.12+ and npm.
 
 ```bash
-git clone https://github.com/hrakashchauhan/Ewosta.git
+git clone https://github.com/Noelalexiouse/Ewosta.git
 cd Ewosta
 npm ci
 npm run dev

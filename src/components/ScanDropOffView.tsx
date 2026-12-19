@@ -66,10 +66,10 @@ export function ScanDropOffView({
     <main className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col gap-5">
       <div>
         <h1 className="font-headline text-[22px] font-bold tracking-tight text-on-surface">
-          Scan &amp; Verify E-Waste Drop-Off
+          Log E-Waste Drop-Off
         </h1>
         <p className="text-[13px] text-on-surface-secondary mt-0.5">
-          Select an item type or upload a photo to confirm the correct Red or Green bin before depositing at an EV hub.
+          Choose an item type for bin guidance, optionally attach a photo to your log, and record your drop-off at an EV hub.
         </p>
       </div>
 
@@ -79,7 +79,7 @@ export function ScanDropOffView({
           {/* Upload Photo Area */}
           <div className="flex flex-col gap-2">
             <span className="text-[12px] font-semibold text-on-surface-secondary">
-              Step 1 · Optional item photo verification
+              Step 1 · Optional photo for your drop-off log
             </span>
             <input
               ref={fileRef}
@@ -109,7 +109,7 @@ export function ScanDropOffView({
                   {photoLabel ? `Attached: ${photoLabel}` : 'Upload or capture item photo'}
                 </p>
                 <p className="text-[12px] text-on-surface-secondary mt-0.5">
-                  Attach a quick picture for your drop-off log, or choose the matching item category below.
+                  Photos are saved with this browser session's demo record; choose an item category below for sorting guidance.
                 </p>
               </div>
               <Upload className="w-4 h-4 text-on-surface-secondary shrink-0" aria-hidden="true" />

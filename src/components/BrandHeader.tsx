@@ -1,4 +1,4 @@
-import { Coins, Menu, X } from 'lucide-react';
+import { Coins, Menu, RotateCcw, X } from 'lucide-react';
 import { useState } from 'react';
 import { AVATAR_ARJUN_URL } from '../data/seed';
 import type { NavRoute, UserRole } from '../types';
@@ -9,11 +9,12 @@ interface BrandHeaderProps {
   points: number;
   onNavigate: (route: NavRoute) => void;
   onRoleChange: (role: UserRole) => void;
+  onResetDemo: () => void;
 }
 
 const NAV_ITEMS: { id: NavRoute; label: string }[] = [
   { id: 'map', label: 'EV Hub Map' },
-  { id: 'scan', label: 'AI Scan & Drop-Off' },
+  { id: 'scan', label: 'Drop-Off & Sorting' },
   { id: 'impact', label: 'My Impact & Store' },
   { id: 'portal', label: 'Partner Portal' },
 ];
@@ -24,6 +25,7 @@ export function BrandHeader({
   points,
   onNavigate,
   onRoleChange,
+  onResetDemo,
 }: BrandHeaderProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarError, setAvatarError] = useState(false);
@@ -93,6 +95,16 @@ export function BrandHeader({
         >
           <Coins className="w-3.5 h-3.5 text-primary" aria-hidden="true" />
           <span>{points.toLocaleString()} pts</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onResetDemo}
+          aria-label="Reset demo data"
+          title="Reset demo data"
+          className="inline-flex items-center justify-center w-9 h-9 rounded-md border border-border text-on-surface-secondary hover:bg-surface-subtle hover:text-on-surface cursor-pointer shrink-0"
+        >
+          <RotateCcw className="w-4 h-4" aria-hidden="true" />
         </button>
 
         <div

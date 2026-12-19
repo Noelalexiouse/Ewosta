@@ -25,6 +25,7 @@ export default function App() {
     redeemReward,
     recordDropOff,
     registerPartner,
+    resetDemoState,
   } = useEwostaState();
 
   const [route, setRoute] = useState<NavRoute>('portal');
@@ -71,6 +72,14 @@ export default function App() {
         points={state.points}
         onNavigate={handleNavigate}
         onRoleChange={handleRoleChange}
+        onResetDemo={() => {
+          if (!window.confirm('Reset all EWOSTA demo data to its starting state?')) return;
+          resetDemoState();
+          setRoute('portal');
+          setRole('partner');
+          setPreselectedHubId(undefined);
+          setToast('Demo data reset to its starting state.');
+        }}
       />
 
       <div className="flex-1">

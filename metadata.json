@@ -1,6 +1,6 @@
 {
   "name": "EWOSTA — EV Hub E-Waste Recycling Network & Partner Portal",
-  "description": "Manage EV charging hub e-waste bins, schedule certified EPR pickups, track hazardous vs. non-hazardous volumes, and publish sponsored rewards live to citizens.",
+  "description": "A frontend-only demo for e-waste drop-offs, EV hub collection, partner operations, and recycling rewards.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

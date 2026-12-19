@@ -1,10 +1,15 @@
 import type { EwostaState } from '../types';
+import avatarArjunUrl from '../assets/images/avatar_arjun_1797664191881.jpg';
+import rewardTechUrl from '../assets/images/reward_tech_voucher_1797664192838.jpg';
+import rewardEvUrl from '../assets/images/reward_ev_credits_1797664192427.jpg';
+import rewardBottleUrl from '../assets/images/reward_eco_bottle_1797664192867.jpg';
+import rewardSolarUrl from '../assets/images/reward_solar_charger_1797664193451.jpg';
 
-export const AVATAR_ARJUN_URL = '/src/assets/images/avatar_arjun_1797664191881.jpg';
-export const REWARD_TECH_URL = '/src/assets/images/reward_tech_voucher_1797664192838.jpg';
-export const REWARD_EV_URL = '/src/assets/images/reward_ev_credits_1797664192427.jpg';
-export const REWARD_BOTTLE_URL = '/src/assets/images/reward_eco_bottle_1797664192867.jpg';
-export const REWARD_SOLAR_URL = '/src/assets/images/reward_solar_charger_1797664193451.jpg';
+export const AVATAR_ARJUN_URL = avatarArjunUrl;
+export const REWARD_TECH_URL = rewardTechUrl;
+export const REWARD_EV_URL = rewardEvUrl;
+export const REWARD_BOTTLE_URL = rewardBottleUrl;
+export const REWARD_SOLAR_URL = rewardSolarUrl;
 
 export const INITIAL_STATE: EwostaState = {
   points: 540,

@@ -1,0 +1,419 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner Portal — EWOSTA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2bd65f68ccd0b7a8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#059669',
+        'primary-hover': '#047857',
+        'on-primary': '#1C1C1C',
+        'primary-soft': '#ECFDF5',
+        'primary-border': '#A7F3D0',
+        'secondary': '#4F46E5',
+        'on-secondary': '#FFFFFF',
+        'secondary-soft': '#EEF2FF',
+        'secondary-border': '#C7D2FE',
+        'canvas': '#F8FAFC',
+        'surface': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-secondary': '#475569',
+        'on-surface-muted': '#94A3B8',
+        'border': '#E2E8F0',
+        'border-strong': '#CBD5E1',
+        'hazard': '#DC2626',
+        'hazard-text': '#B91C1C',
+        'on-hazard': '#FFFFFF',
+        'hazard-soft': '#FEF2F2',
+        'hazard-border': '#FECACA',
+        'safe': '#16A34A',
+        'safe-text': '#15803D',
+        'on-safe': '#272727',
+        'safe-soft': '#F0FDF4',
+        'safe-border': '#BBF7D0',
+        'urgent': '#D97706',
+        'urgent-text': '#B45309',
+        'on-urgent': '#2A2A2A',
+        'urgent-soft': '#FFFBEB',
+        'urgent-border': '#FDE68A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-canvas text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-canvas">
+
+    <!-- SHARED GLOBAL TOP NAVIGATION BAR -->
+    <header class="w-full h-16 bg-surface border-b border-border px-2xl flex items-center justify-between shrink-0 z-30">
+      <div class="w-56 flex items-center gap-sm shrink-0">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="11.5" stroke="#059669" stroke-width="2.2" stroke-dasharray="52 14" stroke-linecap="round"></circle>
+          <path d="M15.5 7.5L10.5 14.5H14.5L12.5 20.5L17.5 13.5H13.5L15.5 7.5Z" fill="#059669"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-on-surface tracking-tight" data-design-text-token="headline-md">EWOSTA</span>
+      </div>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-2xl h-full">
+        <a href="../ewosta-ev-hub-map/EVHubMap.html" class="h-full inline-flex items-center px-xs border-b-2 border-transparent font-label text-label-md text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">EV Hub Map</span>
+        </a>
+        <a href="../ewosta-ai-scan/AIScanDropOff.html" class="h-full inline-flex items-center px-xs border-b-2 border-transparent font-label text-label-md text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">AI Scan &amp; Drop-Off</span>
+        </a>
+        <a href="../ewosta-impact-store/MyImpactStore.html" class="h-full inline-flex items-center px-xs border-b-2 border-transparent font-label text-label-md text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-md">My Impact &amp; Store</span>
+        </a>
+        <a href="../ewosta-partner-portal/PartnerPortal.html" aria-current="page" class="h-full inline-flex items-center px-xs border-b-2 border-primary font-label text-label-md text-on-surface">
+          <span data-design-text-token="label-md">Partner Portal</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-md shrink-0">
+        <div data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-primary-soft text-primary-hover border border-primary-border font-label text-label-md tabular-nums">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">toll</span>
+          <span data-design-text-token="label-md">540 pts</span>
+        </div>
+
+        <div class="inline-flex items-center bg-surface-subtle p-xs rounded-md border border-border" role="group" aria-label="Role switcher">
+          <a href="../ewosta-ev-hub-map/EVHubMap.html" class="px-md py-xs rounded-sm text-on-surface-secondary hover:text-on-surface font-label text-label-sm transition-colors duration-state-change">Citizen</a>
+          <span class="px-md py-xs rounded-sm bg-surface text-on-surface font-label text-label-sm shadow-sm">Partner</span>
+        </div>
+
+        <div class="inline-flex items-center gap-sm pl-xs pr-md py-xs rounded-full bg-surface border border-border">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfp03-7EP36bdcEbmZh3mYUne023W0nDzMvX7QNzeQN3n7g-xzr5kjk3QMtR_IWfPjM1L3c8cKEP2Ub4j1YX_7uQF21QgwhV9FA1sBM_zIeFLypF3apvBkJl44Ftkc5E-Ssklp8v8Sm5cCLzTM9IDALWaHxNiV0dY19D_gj0hu9RKCB1TVbg9JkhQ2_VHpUTQh_5iglGcUS7imdSeuTWVHT-ph2eVRueXzEWIS4mEY3H9mXCUH" alt="Arjun M. profile avatar" class="w-7 h-7 rounded-full object-cover" data-stitch-original-src="562860a75b1ed307===../../images/avatar_arjun.jpg">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Arjun M.</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CENTERED WORKSPACE (max-width 1320px / max-w-7xl, 20px vertical gaps) -->
+    <main class="w-full max-w-7xl mx-auto px-2xl py-xl flex flex-col gap-xl">
+
+      <!-- 1. PARTNER IDENTITY BANNER -->
+      <section aria-label="Partner organization identity" class="bg-surface border border-border rounded-lg px-xl py-lg flex items-center justify-between gap-lg">
+        <div class="flex items-center gap-md flex-wrap">
+          <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">EcoMetal Recyclers Pvt. Ltd.</h1>
+          <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-safe-soft text-safe-text border border-safe-border font-label text-label-sm">
+            <span>CPCB / EPR Certified Partner ✓</span>
+          </span>
+          <span class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-surface-subtle text-on-surface-secondary border border-border font-label text-label-sm tabular-nums">
+            <span class="w-2 h-2 rounded-full bg-primary"></span>
+            <span>Live Network Sync • 8 EWOSTA Hubs</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-sm shrink-0">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="px-lg py-sm rounded-md bg-surface text-on-surface border border-border font-label text-label-md hover:bg-surface-subtle inline-flex items-center gap-xs">
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">download</span>
+            <span data-design-text-token="label-md">Export EPR CSV</span>
+          </button>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="px-lg py-sm rounded-md bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover inline-flex items-center gap-xs">
+            <span data-design-text-token="label-md">+ Sponsor Store Reward</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. OPERATIONAL KPI ROW (4 Equal 25% Cards) -->
+      <section aria-label="Network operational KPIs" class="grid grid-cols-4 gap-lg items-stretch">
+        <article class="bg-surface border border-border rounded-lg p-xl flex flex-col justify-between gap-xs">
+          <span class="font-label text-label-md text-on-surface-secondary">Total Network Weight Waiting</span>
+          <span class="font-headline text-headline-lg text-on-surface tabular-nums">294.5 kg</span>
+          <span class="font-body text-label-sm text-on-surface-secondary">Across 8 active EV hubs</span>
+        </article>
+
+        <article class="bg-surface border border-border rounded-lg p-xl flex flex-col justify-between gap-xs">
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-label text-label-md text-on-surface-secondary">Hazardous Volume (Red Bins)</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-hazard shrink-0"></span>
+          </div>
+          <span class="font-headline text-headline-lg text-hazard-text tabular-nums">118.0 kg (40%)</span>
+          <span class="font-body text-label-sm text-on-surface-secondary">Li-Ion cells, phones, bulbs</span>
+        </article>
+
+        <article class="bg-surface border border-border rounded-lg p-xl flex flex-col justify-between gap-xs">
+          <div class="flex items-center justify-between gap-xs">
+            <span class="font-label text-label-md text-on-surface-secondary">Non-Hazardous Volume (Green Bins)</span>
+            <span class="w-2.5 h-2.5 rounded-full bg-safe shrink-0"></span>
+          </div>
+          <span class="font-headline text-headline-lg text-safe-text tabular-nums">176.5 kg (60%)</span>
+          <span class="font-body text-label-sm text-on-surface-secondary">Cables, keyboards, routers</span>
+        </article>
+
+        <article class="bg-surface border border-border rounded-lg p-xl flex flex-col justify-between gap-xs">
+          <span class="font-label text-label-md text-on-surface-secondary">Hubs Requiring Pickup (&gt;75%)</span>
+          <div class="flex items-center gap-sm">
+            <span class="font-headline text-headline-lg text-on-surface tabular-nums">2 Hubs</span>
+            <span class="px-sm py-xs rounded-full bg-urgent-soft text-urgent-text border border-urgent-border font-label text-label-sm">Alert</span>
+          </div>
+          <span class="font-body text-label-sm text-on-surface-secondary">Edappally (88%) &amp; Kakkanad (82%)</span>
+        </article>
+      </section>
+
+      <!-- 3. INTERNAL SUB-NAVIGATION UNDERLINE TABS -->
+      <nav aria-label="Partner portal sections" class="flex items-center gap-2xl border-b border-border">
+        <a href="#" aria-current="page" class="pb-md border-b-2 border-primary font-label text-label-md text-on-surface">Live Bin Monitor &amp; Pickups</a>
+        <a href="#" class="pb-md border-b-2 border-transparent font-label text-label-md text-on-surface-secondary hover:text-on-surface">EPR Analytics</a>
+        <a href="#" class="pb-md border-b-2 border-transparent font-label text-label-md text-on-surface-secondary hover:text-on-surface">Sponsor Swag &amp; Vouchers</a>
+        <a href="#" class="pb-md border-b-2 border-transparent font-label text-label-md text-on-surface-secondary hover:text-on-surface">Partner Onboarding &amp; Directory</a>
+      </nav>
+
+      <!-- 4. MAIN 2-COLUMN OPERATIONAL WORKSPACE (62% Left / 38% Right) -->
+      <div class="grid grid-cols-12 gap-xl items-start">
+
+        <!-- LEFT PANEL (col-span-8 ~ 64%): EV Station Bin Monitor & Pickup Dispatch Table -->
+        <section aria-label="EV Station Bin Monitor and Pickup Dispatch Table" class="col-span-8 bg-surface border border-border rounded-lg overflow-hidden flex flex-col">
+          <div class="px-xl py-lg border-b border-border flex items-center justify-between gap-md">
+            <div class="relative w-72">
+              <span class="material-symbols-outlined text-on-surface-secondary text-title-sm absolute left-md top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input type="search" placeholder="Filter EV hub or area..." aria-label="Filter EV hub or area" class="w-full pl-3xl pr-md py-xs rounded-md bg-canvas border border-border font-body text-body-sm text-on-surface placeholder:text-on-surface-secondary">
+            </div>
+            <button type="button" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-urgent-soft text-urgent-text border border-urgent-border font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">filter_alt</span>
+              <span>Show Urgent (&gt;75%) Only</span>
+            </button>
+          </div>
+
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-subtle border-b border-border">
+                <tr>
+                  <th scope="col" class="px-lg py-md font-label text-label-sm text-on-surface-secondary">EV Hub &amp; Area</th>
+                  <th scope="col" class="px-lg py-md font-label text-label-sm text-on-surface-secondary">Red Bin (kg &amp; %)</th>
+                  <th scope="col" class="px-lg py-md font-label text-label-sm text-on-surface-secondary">Green Bin (kg &amp; %)</th>
+                  <th scope="col" class="px-lg py-md font-label text-label-sm text-on-surface-secondary">Waiting</th>
+                  <th scope="col" class="px-lg py-md font-label text-label-sm text-on-surface-secondary">Status</th>
+                  <th scope="col" class="px-lg py-md font-label text-label-sm text-on-surface-secondary text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border">
+                <!-- Row 1 -->
+                <tr class="hover:bg-canvas transition-colors duration-state-change">
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface font-semibold">Statiq Fast Hub — Edappally</td>
+                  <td class="px-lg py-md font-body text-label-sm text-hazard-text tabular-nums font-medium">44.0/50 kg (88%)</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">52.0/80 kg (65%)</td>
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface tabular-nums font-semibold">96.0 kg</td>
+                  <td class="px-lg py-md">
+                    <span class="inline-flex px-sm py-xs rounded-full bg-urgent-soft text-urgent-text border border-urgent-border font-label text-label-sm whitespace-nowrap">Needs Pickup</span>
+                  </td>
+                  <td class="px-lg py-md text-right">
+                    <button type="button" class="px-md py-xs rounded-md bg-primary text-on-primary font-label text-label-sm hover:bg-primary-hover whitespace-nowrap">Schedule Pickup</button>
+                  </td>
+                </tr>
+
+                <!-- Row 2 -->
+                <tr class="hover:bg-canvas transition-colors duration-state-change">
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface font-semibold">Ather Grid — Kakkanad Infopark</td>
+                  <td class="px-lg py-md font-body text-label-sm text-hazard-text tabular-nums font-medium">41.0/50 kg (82%)</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">48.0/80 kg (60%)</td>
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface tabular-nums font-semibold">89.0 kg</td>
+                  <td class="px-lg py-md">
+                    <span class="inline-flex px-sm py-xs rounded-full bg-secondary-soft text-secondary border border-secondary-border font-label text-label-sm whitespace-nowrap tabular-nums">Scheduled • 4:00 PM</span>
+                  </td>
+                  <td class="px-lg py-md text-right">
+                    <button type="button" class="px-md py-xs rounded-md bg-surface text-secondary border border-secondary-border font-label text-label-sm hover:bg-secondary-soft whitespace-nowrap">Mark Collected</button>
+                  </td>
+                </tr>
+
+                <!-- Row 3 -->
+                <tr class="hover:bg-canvas transition-colors duration-state-change">
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface font-semibold">Tata Power EZ Charge — MG Road</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">21.0/50 kg (42%)</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">54.4/80 kg (68%)</td>
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface tabular-nums font-semibold">75.4 kg</td>
+                  <td class="px-lg py-md">
+                    <span class="inline-flex px-sm py-xs rounded-full bg-safe-soft text-safe-text border border-safe-border font-label text-label-sm whitespace-nowrap">Healthy</span>
+                  </td>
+                  <td class="px-lg py-md text-right">
+                    <button type="button" class="px-md py-xs rounded-md bg-surface text-on-surface border border-border font-label text-label-sm hover:bg-surface-subtle whitespace-nowrap">Schedule</button>
+                  </td>
+                </tr>
+
+                <!-- Row 4 -->
+                <tr class="hover:bg-canvas transition-colors duration-state-change">
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface font-semibold">BPCL E-Drive — Vyttila</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">18.0/50 kg (36%)</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">41.6/80 kg (52%)</td>
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface tabular-nums font-semibold">59.6 kg</td>
+                  <td class="px-lg py-md">
+                    <span class="inline-flex px-sm py-xs rounded-full bg-safe-soft text-safe-text border border-safe-border font-label text-label-sm whitespace-nowrap">Healthy</span>
+                  </td>
+                  <td class="px-lg py-md text-right">
+                    <button type="button" class="px-md py-xs rounded-md bg-surface text-on-surface border border-border font-label text-label-sm hover:bg-surface-subtle whitespace-nowrap">Schedule</button>
+                  </td>
+                </tr>
+
+                <!-- Row 5 -->
+                <tr class="hover:bg-canvas transition-colors duration-state-change">
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface font-semibold">Zeon Charging — Palarivattom</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">15.0/50 kg (30%)</td>
+                  <td class="px-lg py-md font-body text-label-sm text-on-surface-secondary tabular-nums">32.0/80 kg (40%)</td>
+                  <td class="px-lg py-md font-title text-body-sm text-on-surface tabular-nums font-semibold">47.0 kg</td>
+                  <td class="px-lg py-md">
+                    <span class="inline-flex px-sm py-xs rounded-full bg-safe-soft text-safe-text border border-safe-border font-label text-label-sm whitespace-nowrap">Healthy</span>
+                  </td>
+                  <td class="px-lg py-md text-right">
+                    <button type="button" class="px-md py-xs rounded-md bg-surface text-on-surface border border-border font-label text-label-sm hover:bg-surface-subtle whitespace-nowrap">Schedule</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- RIGHT PANEL (col-span-4 ~ 36-38%): EPR Analytics + Quick Sponsor Reward Publisher -->
+        <aside class="col-span-4 flex flex-col gap-lg">
+
+          <!-- Top Card: Hazardous vs. Non-Hazardous EPR Split -->
+          <section class="bg-surface border border-border rounded-lg p-xl flex flex-col gap-md">
+            <header class="flex items-center justify-between">
+              <h2 class="font-headline text-title-sm text-on-surface">Hazardous vs. Non-Hazardous EPR Split</h2>
+              <span class="font-label text-label-sm text-on-surface-secondary tabular-nums">294.5 kg</span>
+            </header>
+
+            <!-- Stacked Bar -->
+            <div class="w-full h-3 rounded-full bg-surface-subtle overflow-hidden flex">
+              <div class="h-full bg-hazard" style="width: 40%;"></div>
+              <div class="h-full bg-safe" style="width: 60%;"></div>
+            </div>
+
+            <div class="flex items-center gap-lg">
+              <!-- Clean Donut SVG -->
+              <svg viewBox="0 0 80 80" class="w-20 h-20 shrink-0" aria-label="40% Hazardous Red vs 60% Non-Hazardous Green">
+                <circle cx="40" cy="40" r="30" fill="none" stroke="#16A34A" stroke-width="12"></circle>
+                <circle cx="40" cy="40" r="30" fill="none" stroke="#DC2626" stroke-width="12" stroke-dasharray="75.4 188.5" transform="rotate(-90 40 40)"></circle>
+              </svg>
+
+              <div class="flex-1 flex flex-col gap-xs">
+                <div class="flex items-center justify-between text-label-sm">
+                  <span class="text-hazard-text font-medium">Batteries (Red)</span>
+                  <span class="text-on-surface tabular-nums font-semibold">64.2 kg</span>
+                </div>
+                <div class="flex items-center justify-between text-label-sm">
+                  <span class="text-hazard-text font-medium">Phones &amp; Screens (Red)</span>
+                  <span class="text-on-surface tabular-nums font-semibold">53.8 kg</span>
+                </div>
+                <div class="flex items-center justify-between text-label-sm">
+                  <span class="text-safe-text font-medium">Cables &amp; Adapters (Green)</span>
+                  <span class="text-on-surface tabular-nums font-semibold">98.4 kg</span>
+                </div>
+                <div class="flex items-center justify-between text-label-sm">
+                  <span class="text-safe-text font-medium">Peripherals (Green)</span>
+                  <span class="text-on-surface tabular-nums font-semibold">78.1 kg</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Bottom Card: Quick Sponsor Reward Publisher -->
+          <section class="bg-surface border border-border rounded-lg p-xl flex flex-col gap-md">
+            <header class="flex items-center justify-between gap-sm">
+              <h2 class="font-headline text-title-sm text-on-surface">Publish Sponsored Reward to User Store</h2>
+              <span class="px-sm py-xs rounded-full bg-primary-soft text-primary-hover font-label text-label-sm">Live Sync</span>
+            </header>
+
+            <form class="flex flex-col gap-md">
+              <div class="flex flex-col gap-xs">
+                <label for="reward-title" class="font-label text-label-sm text-on-surface-secondary">Reward Title</label>
+                <input id="reward-title" type="text" value="₹250 Refurbished Tech Voucher" class="w-full px-md py-xs rounded-md bg-canvas border border-border font-body text-body-sm text-on-surface">
+              </div>
+
+              <div class="flex flex-col gap-xs">
+                <label for="reward-cat" class="font-label text-label-sm text-on-surface-secondary">Category</label>
+                <select id="reward-cat" class="w-full px-md py-xs rounded-md bg-canvas border border-border font-body text-body-sm text-on-surface">
+                  <option>Partner Voucher</option>
+                  <option>EV Credits</option>
+                  <option>Eco Swag</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-2 gap-md">
+                <div class="flex flex-col gap-xs">
+                  <label for="reward-pts" class="font-label text-label-sm text-on-surface-secondary">Points Cost</label>
+                  <input id="reward-pts" type="number" value="500" class="w-full px-md py-xs rounded-md bg-canvas border border-border font-body text-body-sm text-on-surface tabular-nums">
+                </div>
+                <div class="flex flex-col gap-xs">
+                  <label for="reward-qty" class="font-label text-label-sm text-on-surface-secondary">Stock Qty</label>
+                  <input id="reward-qty" type="number" value="25" class="w-full px-md py-xs rounded-md bg-canvas border border-border font-body text-body-sm text-on-surface tabular-nums">
+                </div>
+              </div>
+
+              <button type="button" class="w-full py-sm px-lg rounded-md bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change">
+                Publish Live to Store
+              </button>
+            </form>
+
+            <a href="#" class="font-label text-label-sm text-secondary hover:underline text-center pt-xs">
+              New recycler or EV network? Open Partner Onboarding Form →
+            </a>
+          </section>
+
+        </aside>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>
